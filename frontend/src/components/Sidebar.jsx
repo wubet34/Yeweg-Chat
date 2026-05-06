@@ -79,7 +79,7 @@ export default function Sidebar({
             <div className="w-7 h-7 rounded-lg bg-blue-500 flex items-center justify-center">
               <MessageSquare className="w-4 h-4 text-white" />
             </div>
-            <span className="text-slate-900 dark:text-white font-bold text-base tracking-tight">Messages</span>
+            <span className="text-slate-900 dark:text-white font-bold text-base tracking-tight">Yewegbcha</span>
           </div>
           <div className="flex items-center gap-1">
             <button onClick={onToggleDark} className="w-8 h-8 flex items-center justify-center rounded-lg hover:bg-slate-100 dark:hover:bg-white/6 transition">
