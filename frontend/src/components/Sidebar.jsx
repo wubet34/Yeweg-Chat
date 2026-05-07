@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { Search, SquarePen, Sun, Moon, LogOut, MessageSquare, Trash2 } from 'lucide-react';
 import { Avatar } from '../utils/avatar.jsx';
+import logo from '../assets/logo.png'
 import axios from '../api/axios';
 
 export default function Sidebar({
@@ -76,8 +77,9 @@ export default function Sidebar({
       <div className="flex-shrink-0 px-3 sm:px-4 pt-4 pb-3">
         <div className="flex items-center justify-between mb-3 sm:mb-4">
           <div className="flex items-center gap-2">
-            <div className="w-7 h-7 rounded-lg bg-blue-500 flex items-center justify-center">
-              <MessageSquare className="w-4 h-4 text-white" />
+            <div className="w-7 h-7 rounded-lg  flex items-center justify-center">
+              
+              <img src={logo} alt="" />
             </div>
             <span className="text-slate-900 dark:text-white font-bold text-base tracking-tight">Yewegbcha</span>
           </div>
